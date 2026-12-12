@@ -74,7 +74,7 @@ jenkins-task2/
 
 The terminal shows `npm test` completing and the application starting on port `3000`.
 
-![Node.js test and start](screenshots/01-nodejs-test-and-start.webp)
+![Node.js test and start.png](https://github.com/rahulguthi033-tech/jenkins-task2/blob/main/screenshots/01-nodejs-test-and-start.png)
 
 ### 2. Docker image, running container, and application logs
 
