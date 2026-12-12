@@ -86,13 +86,13 @@ The terminal shows the Docker image, the running `jenkins-task2-container`, its 
 
 The Jenkins Stage View shows the successful pipeline run across Checkout, Build, Test, Docker Build, Deploy, and Declarative Post Actions. The screenshot also includes an earlier failed run, followed by a successful run.
 
-![Jenkins pipeline stage view](screenshots/03-jenkins-pipeline-stage-view.webp)
+![Jenkins pipeline stage view](https://github.com/rahulguthi033-tech/jenkins-task2/blob/main/screenshots/03-jenkins-pipeline-stage-view.png)
 
 ### 4. Deployed application in the browser
 
 The browser shows the application served on port `3000`, including the updated automatic Jenkins CI/CD pipeline message.
 
-![Deployed application](screenshots/04-deployed-application-browser.webp)
+![Deployed application](https://github.com/rahulguthi033-tech/jenkins-task2/blob/main/screenshots/04-deployed-application-browser.png)
 
 ## Run the Application Manually
 
