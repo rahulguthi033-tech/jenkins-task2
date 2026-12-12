@@ -34,7 +34,7 @@ const server = http.createServer((req, res) => {
 
         <body>
             <h1>Welcome to Rahul's DevOps Project!</h1>
-            <h2>My First Jenkins CI/CD Pipeline</h2>
+            <h2>My Automatic Jenkins CI/CD Pipeline</h2>
             <p>Build | Test | Deploy</p>
             <p>Application Running Successfully!</p>
         </body>
