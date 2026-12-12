@@ -80,7 +80,7 @@ The terminal shows `npm test` completing and the application starting on port `3
 
 The terminal shows the Docker image, the running `jenkins-task2-container`, its port mapping, and application startup logs.
 
-![Docker image, container, and logs](screenshots/02-docker-image-container-and-logs.webp)
+![Docker image, container, and logs](https://github.com/rahulguthi033-tech/jenkins-task2/blob/main/screenshots/02-docker-image-container-and-logs.png)
 
 ### 3. Jenkins pipeline stage view
 
